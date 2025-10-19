@@ -1,0 +1,14 @@
+{
+  "query": {
+    "state": "Delhi",
+    "district": "New Delhi",
+    "complex": "Tis Hazari Court Complex",
+    "date": "2025-10-16"
+  },
+  "fetched_at": "2025-10-19T10:04:50+0530",
+  "source": "https://services.ecourts.gov.in/ecourtindia_v6/?p=cause_list/",
+  "cause_lists": [],
+  "errors": [
+    "State 'Delhi' not found in dropdown."
+  ]
+}

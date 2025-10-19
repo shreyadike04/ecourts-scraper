@@ -1,0 +1,14 @@
+{
+  "query": {
+    "state": "Delhi",
+    "district": "New Delhi",
+    "complex": "Patiala House Court Complex",
+    "date": "2025-10-16"
+  },
+  "fetched_at": "2025-10-16T20:55:11+0530",
+  "source": "https://services.ecourts.gov.in/ecourtindia_v6/?p=cause_list/",
+  "cause_lists": [],
+  "errors": [
+    "State 'Delhi' not found in dropdown."
+  ]
+}
